@@ -75,11 +75,11 @@
 ## 📊 GitHub статистика
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nekotyy&show_icons=true&theme=dark&hide_border=false" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nekotyy&layout=compact&theme=dark&hide_border=false" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api?username=nekotyy&show_icons=true&theme=dark&hide_border=false" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=nekotyy&layout=compact&theme=dark&hide_border=false" height="165" />
 </p>
 <p align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=nekotyy&theme=dark&hide_border=false" />
+  <img src="https://streak-stats.demolab.com/?user=nekotyy&theme=dark&hide_border=false" />
 </p>
 
 ---
