@@ -52,7 +52,7 @@
     </td>
   </tr>
   <tr>
-    <td width="50%">
+    <td colspan="2">
       <a href="https://github.com/nekotyy/pinterest-downloader"><b>pinterest-downloader</b></a><br/>
       Приложение для Windows и Linux для сохранения изображений из открытых вкладок Pinterest с помощью расширения браузера.<br/>
       <sub>C# · .NET · Avalonia · JavaScript</sub>
