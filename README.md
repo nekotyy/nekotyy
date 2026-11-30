@@ -1,4 +1,4 @@
-<img src="assets/sakura.webp" width="1680" height="560" alt="белая сакура за волной жидкого стекла.">
+<img src="assets/sakura-ribbed.webp" width="1680" height="560" alt="белая сакура за рифлёным стеклом.">
 
 # привет, я nekoty. <picture><img src="assets/cat.svg" width="20" height="20" alt=""></picture>
 
