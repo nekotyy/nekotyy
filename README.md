@@ -13,9 +13,7 @@
   <picture><img src="assets/sakura-cover.svg" width="760" alt="белая сакура за рифлёным стеклом."></picture>
 </p>
 
-<p align="center">
-  <picture><img src="assets/divider.svg" width="760" height="8" alt=""></picture>
-</p>
+---
 
 ## проекты. <picture><img src="assets/folder.svg" width="16" height="16" alt=""></picture>
 
@@ -25,9 +23,7 @@
 - **[ferrari-site-dev](https://github.com/nekotyy/ferrari-site-dev)** сайт из трёх страниц на HTML и CSS с видео на фоне. есть [демо](https://nekotyy.github.io/ferrari-site-dev).
 - **[pinterest-downloader](https://github.com/nekotyy/pinterest-downloader)** сохраняет картинки из открытых вкладок pinterest. на windows и linux работает в паре с расширением браузера. написан на C#, Avalonia и JavaScript.
 
-<p align="center">
-  <picture><img src="assets/divider.svg" width="760" height="8" alt=""></picture>
-</p>
+---
 
 ## чем пользуюсь. <picture><img src="assets/code.svg" width="16" height="16" alt=""></picture>
 
@@ -49,9 +45,7 @@
 
 с кодом помогают claude, codex и github copilot.
 
-<p align="center">
-  <picture><img src="assets/divider.svg" width="760" height="8" alt=""></picture>
-</p>
+---
 
 ## активность. <picture><img src="assets/activity.svg" width="16" height="16" alt=""></picture>
 
@@ -64,8 +58,6 @@
   <img src="https://streak-stats.demolab.com/?user=nekotyy&amp;locale=ru&amp;background=211c2b&amp;border=514663&amp;stroke=514663&amp;ring=cbb1e6&amp;fire=e6cae9&amp;currStreakNum=ece6f2&amp;currStreakLabel=e6cae9&amp;sideNums=ece6f2&amp;sideLabels=e6cae9&amp;dates=c5b7cf&amp;border_radius=12&amp;disable_animations=true" alt="серии дней с активностью на github." width="475">
 </p>
 
-<p align="center">
-  <picture><img src="assets/divider.svg" width="760" height="8" alt=""></picture>
-</p>
+---
 
 <p align="center"><sub>а ещё я дурачок.</sub></p>
