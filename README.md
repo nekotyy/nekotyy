@@ -1,4 +1,4 @@
-<h1 align="center">привет, я nekoty. <picture><img src="assets/cat.svg" width="20" height="20" alt=""></picture></h1>
+<h1 align="center">привет, я nekoty.</h1>
 
 <p align="center">учусь на ит и пишу ботов, сайты и приложения. люблю возиться с вёрсткой и мелочами в интерфейсе.</p>
 
@@ -48,12 +48,12 @@
 ## активность. <picture><img src="assets/activity.svg" width="16" height="16" alt=""></picture>
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=nekotyy&amp;show_icons=true&amp;locale=ru&amp;bg_color=211c2b&amp;border_color=514663&amp;title_color=e6cae9&amp;text_color=ece6f2&amp;icon_color=cbb1e6&amp;ring_color=cbb1e6&amp;border_radius=12" alt="статистика профиля на github." width="370">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=nekotyy&amp;layout=compact&amp;hide_progress=true&amp;locale=ru&amp;bg_color=211c2b&amp;border_color=514663&amp;title_color=e6cae9&amp;text_color=ece6f2&amp;border_radius=12" alt="языки в репозиториях." width="330">
+  <img src="https://github-stats-extended.vercel.app/api?username=nekotyy&amp;show_icons=true&amp;locale=ru&amp;bg_color=211c2b&amp;border_color=514663&amp;title_color=e6cae9&amp;text_color=ece6f2&amp;icon_color=cbb1e6&amp;ring_color=cbb1e6&amp;border_radius=12&amp;disable_animations=true" alt="статистика профиля на github." width="370">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=nekotyy&amp;layout=compact&amp;hide_progress=true&amp;locale=ru&amp;bg_color=211c2b&amp;border_color=514663&amp;title_color=e6cae9&amp;text_color=ece6f2&amp;border_radius=12&amp;disable_animations=true" alt="языки в репозиториях." width="330">
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=nekotyy&amp;locale=ru&amp;background=211c2b&amp;border=514663&amp;stroke=514663&amp;ring=cbb1e6&amp;fire=e6cae9&amp;currStreakNum=ece6f2&amp;currStreakLabel=e6cae9&amp;sideNums=ece6f2&amp;sideLabels=e6cae9&amp;dates=c5b7cf&amp;border_radius=12" alt="серии дней с активностью на github." width="475">
+  <img src="https://streak-stats.demolab.com/?user=nekotyy&amp;locale=ru&amp;background=211c2b&amp;border=514663&amp;stroke=514663&amp;ring=cbb1e6&amp;fire=e6cae9&amp;currStreakNum=ece6f2&amp;currStreakLabel=e6cae9&amp;sideNums=ece6f2&amp;sideLabels=e6cae9&amp;dates=c5b7cf&amp;border_radius=12&amp;disable_animations=true" alt="серии дней с активностью на github." width="475">
 </p>
 
 <p align="center">
