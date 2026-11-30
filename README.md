@@ -15,6 +15,12 @@
 
 ---
 
+## образование.
+
+учусь на 2 курсе СПО в ОПК СТИ НИТУ МИСИС. моя специальность 09.02.07 «Информационные системы и программирование».
+
+---
+
 ## проекты. <picture><img src="assets/folder.svg" width="16" height="16" alt=""></picture>
 
 - **[misis-rasp-bot](https://github.com/nekotyy/misis-rasp-bot)** показывает расписание пар в telegram и вк. расписание можно загрузить в веб-панель по фото. под капотом Python, FastAPI, rabbitmq и docker.
@@ -60,4 +66,4 @@
 
 ---
 
-<p align="center"><sub>а ещё я дурачок.</sub></p>
+> а ещё я дурачок.
