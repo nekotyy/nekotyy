@@ -25,6 +25,10 @@
 - **[ferrari-site-dev](https://github.com/nekotyy/ferrari-site-dev)** сайт из трёх страниц на HTML и CSS с видео на фоне. есть [демо](https://nekotyy.github.io/ferrari-site-dev).
 - **[pinterest-downloader](https://github.com/nekotyy/pinterest-downloader)** сохраняет картинки из открытых вкладок pinterest. на windows и linux работает в паре с расширением браузера. написан на C#, Avalonia и JavaScript.
 
+<p align="center">
+  <picture><img src="assets/divider.svg" width="760" height="8" alt=""></picture>
+</p>
+
 ## чем пользуюсь. <picture><img src="assets/code.svg" width="16" height="16" alt=""></picture>
 
 **бэкенд.**<br>
@@ -44,6 +48,10 @@
 ![figma](https://img.shields.io/badge/figma-514663?style=flat-square&logo=figma&logoColor=f4e9f7)
 
 с кодом помогают claude, codex и github copilot.
+
+<p align="center">
+  <picture><img src="assets/divider.svg" width="760" height="8" alt=""></picture>
+</p>
 
 ## активность. <picture><img src="assets/activity.svg" width="16" height="16" alt=""></picture>
 
