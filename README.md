@@ -1,94 +1,28 @@
-<h1 align="center">Привет 👋, я nekoty</h1>
-<p align="center"><b>python / vue / design / ai</b> — вайбкодер, который доводит идеи до продакшна</p>
+# <picture><img src="assets/cat.svg" width="28" height="28" alt=""></picture> привет, я nekoty.
 
-<p align="center">
-  <a href="https://t.me/nekoty"><img src="https://img.shields.io/badge/Telegram-%230088cc.svg?style=for-the-badge&logo=telegram&logoColor=white" /></a>
-  <a href="https://nekoty.ru"><img src="https://img.shields.io/badge/Website-nekoty.ru-black?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://vk.ru/nekotyy"><img src="https://img.shields.io/badge/VK-%234C75A3.svg?style=for-the-badge&logo=vk&logoColor=white" /></a>
-  <a href="https://discord.com/users/1144262019323793408"><img src="https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white" /></a>
+учусь на ит и пишу ботов, сайты и приложения. люблю возиться с вёрсткой и мелочами в интерфейсе. с кодом помогают claude, codex и github copilot.
+
+[сайт](https://nekoty.ru) / [telegram](https://t.me/nekoty) / [вк](https://vk.ru/nekotyy) / [discord](https://discord.com/users/1144262019323793408).
+
+## <picture><img src="assets/folder.svg" width="20" height="20" alt=""></picture> проекты.
+
+- [misis-rasp-bot](https://github.com/nekotyy/misis-rasp-bot) показывает расписание пар в telegram и вк. расписание можно загрузить в веб-панель по фото. под капотом Python, FastAPI, rabbitmq и docker.
+- [botdesk](https://github.com/nekotyy/BotDesk) собирает диалоги нескольких telegram-ботов в одном окне. есть поддержка медиа и сборки под windows. сделан на Electron, React и TypeScript.
+- [tiktok-bot](https://github.com/nekotyy/tiktok-bot) скачивает видео и фото из tiktok, youtube shorts, instagram и вк. работает и в строке ввода, так что можно отправить видео прямо в чат. внутри Python и yt-dlp.
+- в [ferrari-site-dev](https://github.com/nekotyy/ferrari-site-dev) собрал три страницы на HTML и CSS с видео на фоне. есть [демо](https://nekotyy.github.io/ferrari-site-dev).
+- [pinterest-downloader](https://github.com/nekotyy/pinterest-downloader) сохраняет картинки из открытых вкладок pinterest через расширение браузера. работает на windows и linux. написан на C#, Avalonia и JavaScript.
+
+## <picture><img src="assets/code.svg" width="20" height="20" alt=""></picture> чем пользуюсь.
+
+бэкенд пишу на Python с FastAPI или Django. сайты собираю на Vue или обычных HTML и CSS. макеты делаю в figma.
+
+## <picture><img src="assets/activity.svg" width="20" height="20" alt=""></picture> активность.
+
+<p>
+  <img src="https://github-stats-extended.vercel.app/api?username=nekotyy&amp;show_icons=true&amp;theme=dark&amp;hide_border=false" alt="статистика профиля на github." width="395" height="165">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=nekotyy&amp;layout=compact&amp;theme=dark&amp;hide_border=false" alt="языки в репозиториях." width="300" height="165">
 </p>
 
----
+<img src="https://streak-stats.demolab.com/?user=nekotyy&amp;theme=dark&amp;hide_border=false" alt="серии дней с активностью на github." width="495" height="195">
 
-## 💫 Обо мне
-
-Учусь на ИТ-направлении и параллельно собираю вещи, которые реально работают в проде: асинхронных ботов с очередями и веб-дашбордами, desktop-приложения на Electron, сайты и интерфейсы с характером. Закрываю и бэкенд (Python, FastAPI, Django), и фронт (Vue, HTML/CSS), люблю, когда получившееся не просто «работает», а ещё и приятно выглядит.
-
-Активно дружу с AI-инструментами — Claude, Codex, GitHub Copilot — вайбкодинг для меня не про лень, а про скорость и кайф от процесса.
-
-**🚀 Сейчас в фокусе:**
-- продакшн Telegram/VK-боты с RabbitMQ, FastAPI-дашбордами, OCR-импортом и Docker-деплоем
-- desktop-приложения на Electron + React
-- сайты и интерфейсы на Vue / HTML / CSS с упором на визуальный ритм
-- Figma и AI-ассистированная разработка
-
----
-
-## 🛠️ Проекты
-
-<table>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/nekotyy/misis-rasp-bot"><b>misis-rasp-bot</b></a><br/>
-      Асинхронный бот расписания ОПК СТИ НИТУ МИСИС для Telegram и VK: веб-дашборд на FastAPI, RabbitMQ, OCR-импорт расписания по фото через Gemini, счётчики пар, CI/CD и Docker-деплой.<br/>
-      <sub>Python · aiogram · vkbottle · FastAPI · RabbitMQ · SQLite · Alembic</sub>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/nekotyy/BotDesk"><b>BotDesk</b></a><br/>
-      Open-source desktop-приложение на Electron для управления диалогами сразу нескольких Telegram-ботов из одного окна: медиа, шифрование токенов, автосборка и релизы под Windows.<br/>
-      <sub>Electron · React · TypeScript · Vite</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/nekotyy/tiktok-bot"><b>tiktok-bot</b></a><br/>
-      Telegram-бот для скачивания видео и фото из TikTok, YouTube Shorts, Instagram, VK и других площадок без водяных знаков — inline-режим, рейт-лимиты, кэш-канал, Docker.<br/>
-      <sub>Python · aiogram · yt-dlp · Docker</sub>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/nekotyy/ferrari-site-dev"><b>ferrari-site-dev</b></a><br/>
-      Сайт-визитка Ferrari с фирменным шрифтом, видео-фоном и тремя тематическими страницами. <a href="https://nekotyy.github.io/ferrari-site-dev">Демо</a>.<br/>
-      <sub>HTML5 · CSS3</sub>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2">
-      <a href="https://github.com/nekotyy/pinterest-downloader"><b>pinterest-downloader</b></a><br/>
-      Приложение для Windows и Linux для сохранения изображений из открытых вкладок Pinterest с помощью расширения браузера.<br/>
-      <sub>C# · .NET · Avalonia · JavaScript</sub>
-    </td>
-  </tr>
-</table>
-
----
-
-## 💻 Технологии
-
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![FastAPI](https://img.shields.io/badge/fastapi-%23009688.svg?style=for-the-badge&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%232496ED.svg?style=for-the-badge&logo=docker&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/rabbitmq-%23FF6600.svg?style=for-the-badge&logo=rabbitmq&logoColor=white)
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![Electron](https://img.shields.io/badge/electron-%2320232a.svg?style=for-the-badge&logo=electron&logoColor=%2361DAFB)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-
----
-
-## 📊 GitHub статистика
-
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=nekotyy&show_icons=true&theme=dark&hide_border=false" height="165" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=nekotyy&layout=compact&theme=dark&hide_border=false" height="165" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=nekotyy&theme=dark&hide_border=false" />
-</p>
-
----
-
-<p align="center"><i>а еще я дурачок.</i></p>
+а ещё я дурачок.
